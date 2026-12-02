@@ -11,9 +11,14 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
+      "@broodle/data": path.resolve(__dirname, "./src/lib/data.ts"),
     },
   },
   server: {
+    host: true,
+    allowedHosts: true,
+  },
+  preview: {
     host: true,
     allowedHosts: true,
   },
